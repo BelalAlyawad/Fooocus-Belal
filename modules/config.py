@@ -6,7 +6,7 @@ import numbers
 import args_manager
 import tempfile
 import modules.flags
-import modules.sdxl_style1
+import modules.sdxl_styles
 
 from modules.model_loader import load_file_from_url
 from modules.extra_utils import makedirs_with_log, get_files_from_folder, try_eval_env_var
